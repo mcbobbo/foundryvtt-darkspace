@@ -2,17 +2,17 @@
   "_id": "dsTabShopQuirks",
   "name": "Shop Quirks",
   "img": "icons/svg/d20-grey.svg",
-  "description": "<p>Unique flavor or trait of a spacer shop.</p>",
-  "formula": "1d20",
+  "description": "<p>Atmosphere and quirks for shops (GM Guide).</p>",
+  "formula": "1d12",
   "replacement": true,
   "displayRoll": true,
   "results": [
     {
-      "_id": "rtdc43c71115a4ed",
-      "name": "Always plays blaring industrial synthesizer music.",
+      "_id": "rtf784a52593f5a4",
+      "name": "Condensation/Coolant Leaks",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Always plays blaring industrial synthesizer music.",
+      "description": "Condensation/Coolant Leaks",
       "drawn": false,
       "range": [
         1,
@@ -20,14 +20,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rtdc43c71115a4ed"
+      "_key": "!tables.results!dsTabShopQuirks.rtf784a52593f5a4"
     },
     {
-      "_id": "rt6ea0f6376d580e",
-      "name": "Proprietor communicates only through an ancient datapad.",
+      "_id": "rt1c11dfc4ca6ac0",
+      "name": "Metal Surfaces Oxidized",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Proprietor communicates only through an ancient datapad.",
+      "description": "Metal Surfaces Oxidized",
       "drawn": false,
       "range": [
         2,
@@ -35,14 +35,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt6ea0f6376d580e"
+      "_key": "!tables.results!dsTabShopQuirks.rt1c11dfc4ca6ac0"
     },
     {
-      "_id": "rt9e70853966b204",
-      "name": "Strictly barter only; refuses planetary credit scrip.",
+      "_id": "rt34bcbdf4e501e7",
+      "name": "Grimy Film On Counter",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Strictly barter only; refuses planetary credit scrip.",
+      "description": "Grimy Film On Counter",
       "drawn": false,
       "range": [
         3,
@@ -50,14 +50,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt9e70853966b204"
+      "_key": "!tables.results!dsTabShopQuirks.rt34bcbdf4e501e7"
     },
     {
-      "_id": "rta96d0faa855742",
-      "name": "Armed automated turret tracks every customer's eyes.",
+      "_id": "rt39361211233ccb",
+      "name": "Dim, Flickering Lights",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Armed automated turret tracks every customer's eyes.",
+      "description": "Dim, Flickering Lights",
       "drawn": false,
       "range": [
         4,
@@ -65,14 +65,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rta96d0faa855742"
+      "_key": "!tables.results!dsTabShopQuirks.rt39361211233ccb"
     },
     {
-      "_id": "rt51f23a39e7f6bb",
-      "name": "Guarded by a snoring four-armed alien hound.",
+      "_id": "rtdcb7f32d507eba",
+      "name": "Vast, Industrial Interior",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Guarded by a snoring four-armed alien hound.",
+      "description": "Vast, Industrial Interior",
       "drawn": false,
       "range": [
         5,
@@ -80,14 +80,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt51f23a39e7f6bb"
+      "_key": "!tables.results!dsTabShopQuirks.rtdcb7f32d507eba"
     },
     {
-      "_id": "rt3b507d9d6c1b7a",
-      "name": "Smells strongly of burnt ozone, oil, and bitter stimulant tea.",
+      "_id": "rt12c2fa36fa9552",
+      "name": "Confusing Layout",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Smells strongly of burnt ozone, oil, and bitter stimulant tea.",
+      "description": "Confusing Layout",
       "drawn": false,
       "range": [
         6,
@@ -95,14 +95,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt3b507d9d6c1b7a"
+      "_key": "!tables.results!dsTabShopQuirks.rt12c2fa36fa9552"
     },
     {
-      "_id": "rt456bcf91a63ba9",
-      "name": "Dimly lit with flickering neon strips; faces hidden in shadow.",
+      "_id": "rt3ee948edbe3ab4",
+      "name": "Aggressive Neon",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Dimly lit with flickering neon strips; faces hidden in shadow.",
+      "description": "Aggressive Neon",
       "drawn": false,
       "range": [
         7,
@@ -110,14 +110,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt456bcf91a63ba9"
+      "_key": "!tables.results!dsTabShopQuirks.rt3ee948edbe3ab4"
     },
     {
-      "_id": "rt5571a95fdb17fb",
-      "name": "Everything sold is visibly covered in fine red asteroid dust.",
+      "_id": "rtd26e86394f7ea6",
+      "name": "Live Music",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Everything sold is visibly covered in fine red asteroid dust.",
+      "description": "Live Music",
       "drawn": false,
       "range": [
         8,
@@ -125,14 +125,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt5571a95fdb17fb"
+      "_key": "!tables.results!dsTabShopQuirks.rtd26e86394f7ea6"
     },
     {
-      "_id": "rt47363409a6558a",
-      "name": "Claims to be ex-special forces; has cybernetic limbs that twitch.",
+      "_id": "rt000b1fac8e87d4",
+      "name": "Pleasant-Scented Vapor",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Claims to be ex-special forces; has cybernetic limbs that twitch.",
+      "description": "Pleasant-Scented Vapor",
       "drawn": false,
       "range": [
         9,
@@ -140,14 +140,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt47363409a6558a"
+      "_key": "!tables.results!dsTabShopQuirks.rt000b1fac8e87d4"
     },
     {
-      "_id": "rte42da425537b21",
-      "name": "Store is packed inside an uncoupled freighter cargo container.",
+      "_id": "rt3e6200cff19f54",
+      "name": "Levitating Merchandise",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Store is packed inside an uncoupled freighter cargo container.",
+      "description": "Levitating Merchandise",
       "drawn": false,
       "range": [
         10,
@@ -155,14 +155,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rte42da425537b21"
+      "_key": "!tables.results!dsTabShopQuirks.rt3e6200cff19f54"
     },
     {
-      "_id": "rtc1424b9a92cd83",
-      "name": "Secret backroom door accessible only with a password or syndicate sign.",
+      "_id": "rta73e784e774836",
+      "name": "Soundproof Interior",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Secret backroom door accessible only with a password or syndicate sign.",
+      "description": "Soundproof Interior",
       "drawn": false,
       "range": [
         11,
@@ -170,14 +170,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rtc1424b9a92cd83"
+      "_key": "!tables.results!dsTabShopQuirks.rta73e784e774836"
     },
     {
-      "_id": "rt25830de76396b2",
-      "name": "Offers a 10% discount if you bring fresh unrefined ore or batteries.",
+      "_id": "rt182c246da62cee",
+      "name": "Holo-Walls With Exotic Scenes",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Offers a 10% discount if you bring fresh unrefined ore or batteries.",
+      "description": "Holo-Walls With Exotic Scenes",
       "drawn": false,
       "range": [
         12,
@@ -185,130 +185,13 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt25830de76396b2"
-    },
-    {
-      "_id": "rt76e88a64b45213",
-      "name": "Prices fluctuate violently depending on current sector commodity markets.",
-      "type": "text",
-      "img": "icons/svg/d20-black.svg",
-      "description": "Prices fluctuate violently depending on current sector commodity markets.",
-      "drawn": false,
-      "range": [
-        13,
-        13
-      ],
-      "weight": 1,
-      "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt76e88a64b45213"
-    },
-    {
-      "_id": "rtbbf1144a70797f",
-      "name": "Proprietor has a mechanical voice modulator with noticeable audio lag.",
-      "type": "text",
-      "img": "icons/svg/d20-black.svg",
-      "description": "Proprietor has a mechanical voice modulator with noticeable audio lag.",
-      "drawn": false,
-      "range": [
-        14,
-        14
-      ],
-      "weight": 1,
-      "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rtbbf1144a70797f"
-    },
-    {
-      "_id": "rta31f9a492419a4",
-      "name": "Store is completely spotless and sterilized; patrons sprayed upon entry.",
-      "type": "text",
-      "img": "icons/svg/d20-black.svg",
-      "description": "Store is completely spotless and sterilized; patrons sprayed upon entry.",
-      "drawn": false,
-      "range": [
-        15,
-        15
-      ],
-      "weight": 1,
-      "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rta31f9a492419a4"
-    },
-    {
-      "_id": "rtba6bc0076f38dd",
-      "name": "Items are hung on heavy chains dangling from overhead steel catwalks.",
-      "type": "text",
-      "img": "icons/svg/d20-black.svg",
-      "description": "Items are hung on heavy chains dangling from overhead steel catwalks.",
-      "drawn": false,
-      "range": [
-        16,
-        16
-      ],
-      "weight": 1,
-      "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rtba6bc0076f38dd"
-    },
-    {
-      "_id": "rtfd9c5cf2a7158c",
-      "name": "Proprietor has 3 clones who finish each other's sentences.",
-      "type": "text",
-      "img": "icons/svg/d20-black.svg",
-      "description": "Proprietor has 3 clones who finish each other's sentences.",
-      "drawn": false,
-      "range": [
-        17,
-        17
-      ],
-      "weight": 1,
-      "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rtfd9c5cf2a7158c"
-    },
-    {
-      "_id": "rt1ede6290cfe946",
-      "name": "Shop has a zero-gravity section where the best merchandise floats.",
-      "type": "text",
-      "img": "icons/svg/d20-black.svg",
-      "description": "Shop has a zero-gravity section where the best merchandise floats.",
-      "drawn": false,
-      "range": [
-        18,
-        18
-      ],
-      "weight": 1,
-      "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt1ede6290cfe946"
-    },
-    {
-      "_id": "rt91ed05225fb82f",
-      "name": "All purchases come sealed in tamper-evident black plastisteel cases.",
-      "type": "text",
-      "img": "icons/svg/d20-black.svg",
-      "description": "All purchases come sealed in tamper-evident black plastisteel cases.",
-      "drawn": false,
-      "range": [
-        19,
-        19
-      ],
-      "weight": 1,
-      "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rt91ed05225fb82f"
-    },
-    {
-      "_id": "rta58cfc12985e51",
-      "name": "Constantly monitors encrypted police/bounty frequencies over comms.",
-      "type": "text",
-      "img": "icons/svg/d20-black.svg",
-      "description": "Constantly monitors encrypted police/bounty frequencies over comms.",
-      "drawn": false,
-      "range": [
-        20,
-        20
-      ],
-      "weight": 1,
-      "flags": {},
-      "_key": "!tables.results!dsTabShopQuirks.rta58cfc12985e51"
+      "_key": "!tables.results!dsTabShopQuirks.rt182c246da62cee"
     }
   ],
   "folder": null,
+  "ownership": {
+    "default": 0
+  },
   "flags": {},
   "_key": "!tables!dsTabShopQuirks"
 }

@@ -1,0 +1,137 @@
+{
+  "_id": "dsTabDistricts00",
+  "name": "Settlement: Districts",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Step Two of Settlement Generator. Government offices are in the district with the highest roll.</p>",
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt5f7cf4e83fe2a1",
+      "name": "Underhive",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Underhive",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabDistricts00.rt5f7cf4e83fe2a1"
+    },
+    {
+      "_id": "rt0d427e20d9a140",
+      "name": "Low-Rent",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Low-Rent",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabDistricts00.rt0d427e20d9a140"
+    },
+    {
+      "_id": "rtd6d52e4b65aea3",
+      "name": "Industry",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Industry",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabDistricts00.rtd6d52e4b65aea3"
+    },
+    {
+      "_id": "rte730587c8db47d",
+      "name": "Shopping",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Shopping",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabDistricts00.rte730587c8db47d"
+    },
+    {
+      "_id": "rt352e828624a6a7",
+      "name": "High-Rent",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "High-Rent",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabDistricts00.rt352e828624a6a7"
+    },
+    {
+      "_id": "rt5f48159e31d229",
+      "name": "Entertainment",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Entertainment",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabDistricts00.rt5f48159e31d229"
+    },
+    {
+      "_id": "rtdaa2cc397febcd",
+      "name": "Academy",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Academy",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabDistricts00.rtdaa2cc397febcd"
+    },
+    {
+      "_id": "rtf48d17ebc1ff4f",
+      "name": "Garrison",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Garrison",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabDistricts00.rtf48d17ebc1ff4f"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabDistricts00"
+}

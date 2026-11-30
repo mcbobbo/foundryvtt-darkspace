@@ -1,0 +1,107 @@
+{
+  "_id": "dsTabCantFoodScrap",
+  "name": "Cantina Food: Scraps",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Scraps (1d4 cr) served at Seedy Cantinas and Local Bars.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt6bd7f5a1554cb2",
+      "name": "Algae Sludge (1d4 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Algae Sludge (1d4 cr)",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodScrap.rt6bd7f5a1554cb2"
+    },
+    {
+      "_id": "rt23ad1755e817af",
+      "name": "Roach-Bar (1d4 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Roach-Bar (1d4 cr)",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodScrap.rt23ad1755e817af"
+    },
+    {
+      "_id": "rtdd2f23dc0a2275",
+      "name": "Recycled Yeast Paste (1d4 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Recycled Yeast Paste (1d4 cr)",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodScrap.rtdd2f23dc0a2275"
+    },
+    {
+      "_id": "rte0c686c4e11511",
+      "name": "Dried Food Squares (1d4 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Dried Food Squares (1d4 cr)",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodScrap.rte0c686c4e11511"
+    },
+    {
+      "_id": "rt10fe2cc8c416f8",
+      "name": "Spacebat-on-a-Stick (1d4 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Spacebat-on-a-Stick (1d4 cr)",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodScrap.rt10fe2cc8c416f8"
+    },
+    {
+      "_id": "rt91b7f8a32de31d",
+      "name": "Vat Scrapings (1d4 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Vat Scrapings (1d4 cr)",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodScrap.rt91b7f8a32de31d"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabCantFoodScrap"
+}

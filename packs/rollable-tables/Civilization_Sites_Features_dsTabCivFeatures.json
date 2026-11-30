@@ -1,0 +1,317 @@
+{
+  "_id": "dsTabCivFeatures",
+  "name": "Civilization Sites: Features",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Civilization Sites Features (GM Guide p. 155).</p>",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rtb4fc36879eb3c5",
+      "name": "Hidden Door",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Hidden Door",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rtb4fc36879eb3c5"
+    },
+    {
+      "_id": "rt5dc1ce8a70c33a",
+      "name": "Energy Shield",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Energy Shield",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt5dc1ce8a70c33a"
+    },
+    {
+      "_id": "rt7479e520b27404",
+      "name": "Teleporter Grid",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Teleporter Grid",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt7479e520b27404"
+    },
+    {
+      "_id": "rt3c9e5c5c3b7468",
+      "name": "Concealed Goods",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Concealed Goods",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt3c9e5c5c3b7468"
+    },
+    {
+      "_id": "rtf7ffbb4f0a7ed8",
+      "name": "Abandoned Salvage",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Abandoned Salvage",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rtf7ffbb4f0a7ed8"
+    },
+    {
+      "_id": "rt84e605a91f5909",
+      "name": "Data Terminal",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Data Terminal",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt84e605a91f5909"
+    },
+    {
+      "_id": "rt6b06bac1c02a97",
+      "name": "Hanging Wires",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Hanging Wires",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt6b06bac1c02a97"
+    },
+    {
+      "_id": "rtb05142da374d69",
+      "name": "Collapsed Tunnel",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Collapsed Tunnel",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rtb05142da374d69"
+    },
+    {
+      "_id": "rt692006b99c7711",
+      "name": "Broken Armor",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Broken Armor",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt692006b99c7711"
+    },
+    {
+      "_id": "rt735f7d034e2c80",
+      "name": "Dusty Furniture",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Dusty Furniture",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt735f7d034e2c80"
+    },
+    {
+      "_id": "rtce841e753e7485",
+      "name": "Squatter Camp",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Squatter Camp",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rtce841e753e7485"
+    },
+    {
+      "_id": "rt76f7aef51ff0f2",
+      "name": "Forgotten Shrine",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Forgotten Shrine",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt76f7aef51ff0f2"
+    },
+    {
+      "_id": "rt213599f40b2fa7",
+      "name": "Makeshift Barricade",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Makeshift Barricade",
+      "drawn": false,
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt213599f40b2fa7"
+    },
+    {
+      "_id": "rtdef43db08acb3a",
+      "name": "Comms Array",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Comms Array",
+      "drawn": false,
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rtdef43db08acb3a"
+    },
+    {
+      "_id": "rtc6cfa672fc9618",
+      "name": "Wandering Merchant",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Wandering Merchant",
+      "drawn": false,
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rtc6cfa672fc9618"
+    },
+    {
+      "_id": "rt68c34eb5bfdd99",
+      "name": "Abandoned Supplies",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Abandoned Supplies",
+      "drawn": false,
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt68c34eb5bfdd99"
+    },
+    {
+      "_id": "rt521d30c5dd61ea",
+      "name": "Medical Scanners",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Medical Scanners",
+      "drawn": false,
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt521d30c5dd61ea"
+    },
+    {
+      "_id": "rt7767a2911bfb54",
+      "name": "Environmental Controls",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Environmental Controls",
+      "drawn": false,
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt7767a2911bfb54"
+    },
+    {
+      "_id": "rt8ede26dc2a9a45",
+      "name": "Smuggler's Cache",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Smuggler's Cache",
+      "drawn": false,
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rt8ede26dc2a9a45"
+    },
+    {
+      "_id": "rte2d5b78805e517",
+      "name": "Empty Corridor",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Empty Corridor",
+      "drawn": false,
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivFeatures.rte2d5b78805e517"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabCivFeatures"
+}

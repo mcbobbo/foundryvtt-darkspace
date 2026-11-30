@@ -1,0 +1,92 @@
+{
+  "_id": "dsTabPoiIndustry",
+  "name": "Settlement POI: Industry",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Points of Interest for Industry districts.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt54291f08dbc85f",
+      "name": "Gang Hideout",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Gang Hideout",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiIndustry.rt54291f08dbc85f"
+    },
+    {
+      "_id": "rt2d46bff31690cd",
+      "name": "Manufacturing",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Manufacturing",
+      "drawn": false,
+      "range": [
+        2,
+        3
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiIndustry.rt2d46bff31690cd"
+    },
+    {
+      "_id": "rtb9ee3b39dd4af5",
+      "name": "Logistics/Transportation",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Logistics/Transportation",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiIndustry.rtb9ee3b39dd4af5"
+    },
+    {
+      "_id": "rtea0eee8c28a0bb",
+      "name": "Utilities",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Utilities",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiIndustry.rtea0eee8c28a0bb"
+    },
+    {
+      "_id": "rt291c0d2d4504b3",
+      "name": "Local Bar",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Local Bar",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiIndustry.rt291c0d2d4504b3"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabPoiIndustry"
+}

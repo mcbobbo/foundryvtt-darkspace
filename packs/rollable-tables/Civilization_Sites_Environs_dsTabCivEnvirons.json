@@ -1,0 +1,317 @@
+{
+  "_id": "dsTabCivEnvirons",
+  "name": "Civilization Sites: Environs",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Civilization Sites Environs (GM Guide p. 155).</p>",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt9036f52dd7f71a",
+      "name": "Control Room",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Control Room",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt9036f52dd7f71a"
+    },
+    {
+      "_id": "rt8f8a35804dc4cb",
+      "name": "Engine Room",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Engine Room",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt8f8a35804dc4cb"
+    },
+    {
+      "_id": "rt11d78363c2a53b",
+      "name": "Observation Post",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Observation Post",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt11d78363c2a53b"
+    },
+    {
+      "_id": "rt9847f28d38cba9",
+      "name": "Cryo Chamber",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Cryo Chamber",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt9847f28d38cba9"
+    },
+    {
+      "_id": "rt6668ba51f01451",
+      "name": "Inhabited Base",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Inhabited Base",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt6668ba51f01451"
+    },
+    {
+      "_id": "rt56b25cbcfc653a",
+      "name": "Artificial Biome",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Artificial Biome",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt56b25cbcfc653a"
+    },
+    {
+      "_id": "rtec171820cde879",
+      "name": "Power Core",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Power Core",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rtec171820cde879"
+    },
+    {
+      "_id": "rtbc1c8f128ca1c3",
+      "name": "Cargo Hold",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Cargo Hold",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rtbc1c8f128ca1c3"
+    },
+    {
+      "_id": "rtf5a2055feed9a8",
+      "name": "Barren Wastes",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Barren Wastes",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rtf5a2055feed9a8"
+    },
+    {
+      "_id": "rtb5c02b0e20d4bf",
+      "name": "Exhaust Vents",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Exhaust Vents",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rtb5c02b0e20d4bf"
+    },
+    {
+      "_id": "rt72ee529856c120",
+      "name": "Imposing Tower",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Imposing Tower",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt72ee529856c120"
+    },
+    {
+      "_id": "rt7dcf5f909a3f06",
+      "name": "Subterranean Bunker",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Subterranean Bunker",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt7dcf5f909a3f06"
+    },
+    {
+      "_id": "rtf0d669357b05eb",
+      "name": "Orbital Platform",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Orbital Platform",
+      "drawn": false,
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rtf0d669357b05eb"
+    },
+    {
+      "_id": "rtdab5db5a89e2fb",
+      "name": "Domed Habitat",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Domed Habitat",
+      "drawn": false,
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rtdab5db5a89e2fb"
+    },
+    {
+      "_id": "rt20d76ffe585b1e",
+      "name": "Working Medbay",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Working Medbay",
+      "drawn": false,
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt20d76ffe585b1e"
+    },
+    {
+      "_id": "rtc65b3639880fde",
+      "name": "Ancient Temple",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Ancient Temple",
+      "drawn": false,
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rtc65b3639880fde"
+    },
+    {
+      "_id": "rta9d585a0add3fe",
+      "name": "Military Installation",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Military Installation",
+      "drawn": false,
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rta9d585a0add3fe"
+    },
+    {
+      "_id": "rt17e43321b404cd",
+      "name": "Mining Complex",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Mining Complex",
+      "drawn": false,
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt17e43321b404cd"
+    },
+    {
+      "_id": "rtdac2dad1901278",
+      "name": "Research Station",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Research Station",
+      "drawn": false,
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rtdac2dad1901278"
+    },
+    {
+      "_id": "rt5c4dee4ed35b4b",
+      "name": "Living Quarters",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Living Quarters",
+      "drawn": false,
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivEnvirons.rt5c4dee4ed35b4b"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabCivEnvirons"
+}

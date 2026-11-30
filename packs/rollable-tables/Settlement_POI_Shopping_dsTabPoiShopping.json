@@ -1,0 +1,92 @@
+{
+  "_id": "dsTabPoiShopping",
+  "name": "Settlement POI: Shopping",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Points of Interest for Shopping districts.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt0e4bf7e948f268",
+      "name": "Black Market Dealer",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Black Market Dealer",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiShopping.rt0e4bf7e948f268"
+    },
+    {
+      "_id": "rt4657050023bb2a",
+      "name": "Vendor Stall",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Vendor Stall",
+      "drawn": false,
+      "range": [
+        2,
+        3
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiShopping.rt4657050023bb2a"
+    },
+    {
+      "_id": "rted5b1a0a1b7aab",
+      "name": "Small Temple/Shrine",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Small Temple/Shrine",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiShopping.rted5b1a0a1b7aab"
+    },
+    {
+      "_id": "rt1524ad1f1150c5",
+      "name": "Local Bar",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Local Bar",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiShopping.rt1524ad1f1150c5"
+    },
+    {
+      "_id": "rt578153393a441a",
+      "name": "High-End Boutique",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "High-End Boutique",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiShopping.rt578153393a441a"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabPoiShopping"
+}

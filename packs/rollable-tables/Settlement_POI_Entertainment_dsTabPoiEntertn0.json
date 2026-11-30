@@ -1,0 +1,92 @@
+{
+  "_id": "dsTabPoiEntertn0",
+  "name": "Settlement POI: Entertainment",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Points of Interest for Entertainment districts.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt97265048a250b9",
+      "name": "Bathhouse",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Bathhouse",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiEntertn0.rt97265048a250b9"
+    },
+    {
+      "_id": "rt1751df283f8724",
+      "name": "Local Bar",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Local Bar",
+      "drawn": false,
+      "range": [
+        2,
+        3
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiEntertn0.rt1751df283f8724"
+    },
+    {
+      "_id": "rt998b10cb04ce05",
+      "name": "Exclusive Lounge",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Exclusive Lounge",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiEntertn0.rt998b10cb04ce05"
+    },
+    {
+      "_id": "rt01ec25f9f03421",
+      "name": "High-End Boutique",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "High-End Boutique",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiEntertn0.rt01ec25f9f03421"
+    },
+    {
+      "_id": "rte2a8794974f573",
+      "name": "Theater or Arena",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Theater or Arena",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiEntertn0.rte2a8794974f573"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabPoiEntertn0"
+}

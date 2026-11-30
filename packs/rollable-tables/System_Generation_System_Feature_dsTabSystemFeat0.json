@@ -1,0 +1,137 @@
+{
+  "_id": "dsTabSystemFeat0",
+  "name": "System Generation: System Feature",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Step Two of Planetary System Generation.</p>",
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt6ce1e619bf21e7",
+      "name": "Rogue Planet",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Rogue Planet",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemFeat0.rt6ce1e619bf21e7"
+    },
+    {
+      "_id": "rtbff8b9d722d353",
+      "name": "Asteroid Field",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Asteroid Field",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemFeat0.rtbff8b9d722d353"
+    },
+    {
+      "_id": "rtebe34500b92cc7",
+      "name": "Nebula",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Nebula",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemFeat0.rtebe34500b92cc7"
+    },
+    {
+      "_id": "rt878db1f6e8228b",
+      "name": "Wreckage",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Wreckage",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemFeat0.rt878db1f6e8228b"
+    },
+    {
+      "_id": "rt308b2ec6e6049d",
+      "name": "Space Station",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Space Station",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemFeat0.rt308b2ec6e6049d"
+    },
+    {
+      "_id": "rtae3f5976d8e13b",
+      "name": "Megafauna",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Megafauna",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemFeat0.rtae3f5976d8e13b"
+    },
+    {
+      "_id": "rt24ec7d82d1d2e7",
+      "name": "Comets",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Comets",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemFeat0.rt24ec7d82d1d2e7"
+    },
+    {
+      "_id": "rt4fe61a8515dc21",
+      "name": "Mega-structure",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Mega-structure",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemFeat0.rt4fe61a8515dc21"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabSystemFeat0"
+}

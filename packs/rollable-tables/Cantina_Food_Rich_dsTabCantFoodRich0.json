@@ -1,0 +1,107 @@
+{
+  "_id": "dsTabCantFoodRich0",
+  "name": "Cantina Food: Rich",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Rich delicacies (1d10x10 cr) served at Exclusive Lounges.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rte0a774388d8308",
+      "name": "Caelix Steak (1d10x10 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Caelix Steak (1d10x10 cr)",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodRich0.rte0a774388d8308"
+    },
+    {
+      "_id": "rtad4f07154a6f19",
+      "name": "Space Crab Legs (1d10x10 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Space Crab Legs (1d10x10 cr)",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodRich0.rtad4f07154a6f19"
+    },
+    {
+      "_id": "rt09bd53c1f2893e",
+      "name": "Sun-Ripened Verdanite (1d10x10 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Sun-Ripened Verdanite (1d10x10 cr)",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodRich0.rt09bd53c1f2893e"
+    },
+    {
+      "_id": "rt67b21895454701",
+      "name": "Starhorn Caviar (1d10x10 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Starhorn Caviar (1d10x10 cr)",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodRich0.rt67b21895454701"
+    },
+    {
+      "_id": "rtb80984557abeb4",
+      "name": "Raptor Ribs (1d10x10 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Raptor Ribs (1d10x10 cr)",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodRich0.rtb80984557abeb4"
+    },
+    {
+      "_id": "rt6b647c558c753c",
+      "name": "Glazed Xeno-Wing (1d10x10 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Glazed Xeno-Wing (1d10x10 cr)",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodRich0.rt6b647c558c753c"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabCantFoodRich0"
+}

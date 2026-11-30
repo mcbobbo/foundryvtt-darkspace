@@ -1,0 +1,62 @@
+{
+  "_id": "dsTabSettleMotiv",
+  "name": "Settlement: Motivation",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Overall motivation of a settlement or district.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rtb6a8b309c65f21",
+      "name": "Vile",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Vile",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleMotiv.rtb6a8b309c65f21"
+    },
+    {
+      "_id": "rt8dc86ad5246f08",
+      "name": "Survivor",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Survivor",
+      "drawn": false,
+      "range": [
+        2,
+        5
+      ],
+      "weight": 4,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleMotiv.rt8dc86ad5246f08"
+    },
+    {
+      "_id": "rt97f5a504167c34",
+      "name": "Virtuous",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Virtuous",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleMotiv.rt97f5a504167c34"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabSettleMotiv"
+}

@@ -1,0 +1,197 @@
+{
+  "_id": "dsTabShopVendor0",
+  "name": "Shop Merchandise: Vendor Stall",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Vendor Stall merchandise (GM Guide).</p>",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt7fa75cdd938a31",
+      "name": "Weapons",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Weapons",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rt7fa75cdd938a31"
+    },
+    {
+      "_id": "rta759c4e0b6a586",
+      "name": "Apparel",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Apparel",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rta759c4e0b6a586"
+    },
+    {
+      "_id": "rt88968df6e8522a",
+      "name": "Medical Supplies",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Medical Supplies",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rt88968df6e8522a"
+    },
+    {
+      "_id": "rtdfd60f51b5862e",
+      "name": "Components and Parts",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Components and Parts",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rtdfd60f51b5862e"
+    },
+    {
+      "_id": "rtc3fc6419a3688e",
+      "name": "Street Food",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Street Food",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rtc3fc6419a3688e"
+    },
+    {
+      "_id": "rt7ae4d78686a635",
+      "name": "Spacer Gear",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Spacer Gear",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rt7ae4d78686a635"
+    },
+    {
+      "_id": "rt3f6724dbf8ba14",
+      "name": "Information and Data",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Information and Data",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rt3f6724dbf8ba14"
+    },
+    {
+      "_id": "rt4003b9b27aee05",
+      "name": "Foodstuffs",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Foodstuffs",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rt4003b9b27aee05"
+    },
+    {
+      "_id": "rt44d94051baa940",
+      "name": "Work Automata",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Work Automata",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rt44d94051baa940"
+    },
+    {
+      "_id": "rtc3fc081423a20c",
+      "name": "Arts and Crafts",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Arts and Crafts",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rtc3fc081423a20c"
+    },
+    {
+      "_id": "rtc9de31bbb29d98",
+      "name": "Entertainment Media",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Entertainment Media",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rtc9de31bbb29d98"
+    },
+    {
+      "_id": "rt37ae3cafaa121a",
+      "name": "Biologicals",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Biologicals",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopVendor0.rt37ae3cafaa121a"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabShopVendor0"
+}

@@ -2,17 +2,17 @@
   "_id": "dsTabShopColor",
   "name": "Shop Names: Color",
   "img": "icons/svg/d20-grey.svg",
-  "description": "<p>Color descriptor for vendor.</p>",
+  "description": "<p>Color word for shop names (GM Guide).</p>",
   "formula": "1d20",
   "replacement": true,
   "displayRoll": true,
   "results": [
     {
-      "_id": "rt20e734efa70bfd",
-      "name": "Rust",
+      "_id": "rtfc320b866bc2bd",
+      "name": "Red",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Rust",
+      "description": "Red",
       "drawn": false,
       "range": [
         1,
@@ -20,14 +20,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt20e734efa70bfd"
+      "_key": "!tables.results!dsTabShopColor.rtfc320b866bc2bd"
     },
     {
-      "_id": "rtd176c5cd588a36",
-      "name": "Grey",
+      "_id": "rtbe2899d99e2edb",
+      "name": "Blue",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Grey",
+      "description": "Blue",
       "drawn": false,
       "range": [
         2,
@@ -35,14 +35,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rtd176c5cd588a36"
+      "_key": "!tables.results!dsTabShopColor.rtbe2899d99e2edb"
     },
     {
-      "_id": "rt701c07c1450b9d",
-      "name": "Neon",
+      "_id": "rt28127d0e5e0e8a",
+      "name": "Black",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Neon",
+      "description": "Black",
       "drawn": false,
       "range": [
         3,
@@ -50,14 +50,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt701c07c1450b9d"
+      "_key": "!tables.results!dsTabShopColor.rt28127d0e5e0e8a"
     },
     {
-      "_id": "rta3338eec9b71f8",
-      "name": "Black",
+      "_id": "rt25d53011a44d9a",
+      "name": "Silver",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Black",
+      "description": "Silver",
       "drawn": false,
       "range": [
         4,
@@ -65,14 +65,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rta3338eec9b71f8"
+      "_key": "!tables.results!dsTabShopColor.rt25d53011a44d9a"
     },
     {
-      "_id": "rt2b13cb8b0cd103",
-      "name": "Red",
+      "_id": "rtaaafd27d1e4a4d",
+      "name": "Chrome",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Red",
+      "description": "Chrome",
       "drawn": false,
       "range": [
         5,
@@ -80,14 +80,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt2b13cb8b0cd103"
+      "_key": "!tables.results!dsTabShopColor.rtaaafd27d1e4a4d"
     },
     {
-      "_id": "rteac59311799e53",
-      "name": "Concrete",
+      "_id": "rt15f598a5dd60dc",
+      "name": "Gold",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Concrete",
+      "description": "Gold",
       "drawn": false,
       "range": [
         6,
@@ -95,14 +95,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rteac59311799e53"
+      "_key": "!tables.results!dsTabShopColor.rt15f598a5dd60dc"
     },
     {
-      "_id": "rt16e8215fbf89a0",
-      "name": "Chrome",
+      "_id": "rt56e5822ec09c8c",
+      "name": "White",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Chrome",
+      "description": "White",
       "drawn": false,
       "range": [
         7,
@@ -110,14 +110,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt16e8215fbf89a0"
+      "_key": "!tables.results!dsTabShopColor.rt56e5822ec09c8c"
     },
     {
-      "_id": "rt4df444c60603d2",
-      "name": "Blue",
+      "_id": "rt7d599fbeeeb0c0",
+      "name": "Green",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Blue",
+      "description": "Green",
       "drawn": false,
       "range": [
         8,
@@ -125,14 +125,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt4df444c60603d2"
+      "_key": "!tables.results!dsTabShopColor.rt7d599fbeeeb0c0"
     },
     {
-      "_id": "rt65e8e5fb2791a6",
-      "name": "Silver",
+      "_id": "rt8315911579fb55",
+      "name": "Crimson",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Silver",
+      "description": "Crimson",
       "drawn": false,
       "range": [
         9,
@@ -140,14 +140,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt65e8e5fb2791a6"
+      "_key": "!tables.results!dsTabShopColor.rt8315911579fb55"
     },
     {
-      "_id": "rtc2a534c39aadb0",
-      "name": "Green",
+      "_id": "rta82a41fb861572",
+      "name": "Neon",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Green",
+      "description": "Neon",
       "drawn": false,
       "range": [
         10,
@@ -155,14 +155,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rtc2a534c39aadb0"
+      "_key": "!tables.results!dsTabShopColor.rta82a41fb861572"
     },
     {
-      "_id": "rt75091e021ae083",
-      "name": "Steel",
+      "_id": "rtb4d33fdb3d9d2a",
+      "name": "Violet",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Steel",
+      "description": "Violet",
       "drawn": false,
       "range": [
         11,
@@ -170,14 +170,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt75091e021ae083"
+      "_key": "!tables.results!dsTabShopColor.rtb4d33fdb3d9d2a"
     },
     {
-      "_id": "rtad7f25cc49d42f",
-      "name": "Ice",
+      "_id": "rt1b28cd5854c72a",
+      "name": "Rust",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Ice",
+      "description": "Rust",
       "drawn": false,
       "range": [
         12,
@@ -185,14 +185,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rtad7f25cc49d42f"
+      "_key": "!tables.results!dsTabShopColor.rt1b28cd5854c72a"
     },
     {
-      "_id": "rtd124e75c19e16d",
-      "name": "Cobalt",
+      "_id": "rt78856b245dba9d",
+      "name": "Grey",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Cobalt",
+      "description": "Grey",
       "drawn": false,
       "range": [
         13,
@@ -200,14 +200,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rtd124e75c19e16d"
+      "_key": "!tables.results!dsTabShopColor.rt78856b245dba9d"
     },
     {
-      "_id": "rt3c2ae410e4d57c",
-      "name": "Amber",
+      "_id": "rt00a1bcbe48b19a",
+      "name": "Onyx",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Amber",
+      "description": "Onyx",
       "drawn": false,
       "range": [
         14,
@@ -215,14 +215,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt3c2ae410e4d57c"
+      "_key": "!tables.results!dsTabShopColor.rt00a1bcbe48b19a"
     },
     {
-      "_id": "rt67d77251572d61",
-      "name": "Gold",
+      "_id": "rtfe045d457a58aa",
+      "name": "Azure",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Gold",
+      "description": "Azure",
       "drawn": false,
       "range": [
         15,
@@ -230,14 +230,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt67d77251572d61"
+      "_key": "!tables.results!dsTabShopColor.rtfe045d457a58aa"
     },
     {
-      "_id": "rt499787b183e7aa",
-      "name": "Onyx",
+      "_id": "rt267681da700855",
+      "name": "Scarlet",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Onyx",
+      "description": "Scarlet",
       "drawn": false,
       "range": [
         16,
@@ -245,14 +245,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt499787b183e7aa"
+      "_key": "!tables.results!dsTabShopColor.rt267681da700855"
     },
     {
-      "_id": "rt0e82e9732987fe",
-      "name": "Azure",
+      "_id": "rt33cabec84a714b",
+      "name": "Cobalt",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Azure",
+      "description": "Cobalt",
       "drawn": false,
       "range": [
         17,
@@ -260,14 +260,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt0e82e9732987fe"
+      "_key": "!tables.results!dsTabShopColor.rt33cabec84a714b"
     },
     {
-      "_id": "rt84a39f81f6d48b",
-      "name": "Violet",
+      "_id": "rt3751fb473486c1",
+      "name": "Pale",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Violet",
+      "description": "Pale",
       "drawn": false,
       "range": [
         18,
@@ -275,14 +275,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt84a39f81f6d48b"
+      "_key": "!tables.results!dsTabShopColor.rt3751fb473486c1"
     },
     {
-      "_id": "rt6c4e040049e87f",
-      "name": "Pearl",
+      "_id": "rt8da285a949a12f",
+      "name": "Dark",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Pearl",
+      "description": "Dark",
       "drawn": false,
       "range": [
         19,
@@ -290,14 +290,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt6c4e040049e87f"
+      "_key": "!tables.results!dsTabShopColor.rt8da285a949a12f"
     },
     {
-      "_id": "rt139a5c4acc19f3",
-      "name": "Platinum",
+      "_id": "rt4fcd61469897d9",
+      "name": "Amber",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Platinum",
+      "description": "Amber",
       "drawn": false,
       "range": [
         20,
@@ -305,10 +305,13 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopColor.rt139a5c4acc19f3"
+      "_key": "!tables.results!dsTabShopColor.rt4fcd61469897d9"
     }
   ],
   "folder": null,
+  "ownership": {
+    "default": 0
+  },
   "flags": {},
   "_key": "!tables!dsTabShopColor"
 }

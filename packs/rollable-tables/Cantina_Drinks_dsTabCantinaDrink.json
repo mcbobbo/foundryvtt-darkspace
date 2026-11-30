@@ -2,17 +2,17 @@
   "_id": "dsTabCantinaDrink",
   "name": "Cantina: Drinks",
   "img": "icons/svg/d20-grey.svg",
-  "description": "<p>Available beverages at spacer dive bars and lounges.</p>",
-  "formula": "1d4",
+  "description": "<p>DarkSpace Cantina Drinks table (GM Guide).</p>",
+  "formula": "1d12",
   "replacement": true,
   "displayRoll": true,
   "results": [
     {
-      "_id": "rtedffd85f3a5f9a",
-      "name": "Swill / Tepid Synth-Ale (1cr)",
+      "_id": "rt96905b9af885f9",
+      "name": "Drip Tray Dregs. 1cr, A mix of whatever spilled on the bar mat; -1 CON 1 hour",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Swill / Tepid Synth-Ale (1cr)",
+      "description": "Drip Tray Dregs. 1cr, A mix of whatever spilled on the bar mat; -1 CON 1 hour",
       "drawn": false,
       "range": [
         1,
@@ -20,14 +20,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaDrink.rtedffd85f3a5f9a"
+      "_key": "!tables.results!dsTabCantinaDrink.rt96905b9af885f9"
     },
     {
-      "_id": "rtea3c96cb4f4cbc",
-      "name": "Filtered Hooch / Grain Spirit (2cr)",
+      "_id": "rte93aef8625e0a2",
+      "name": "Tech-Cleanse. 1cr, Industrial solvent, no label; DC 12 CON or DISADV all checks 1 hour.",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Filtered Hooch / Grain Spirit (2cr)",
+      "description": "Tech-Cleanse. 1cr, Industrial solvent, no label; DC 12 CON or DISADV all checks 1 hour.",
       "drawn": false,
       "range": [
         2,
@@ -35,14 +35,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaDrink.rtea3c96cb4f4cbc"
+      "_key": "!tables.results!dsTabCantinaDrink.rte93aef8625e0a2"
     },
     {
-      "_id": "rta617e8d231439d",
-      "name": "Ionized Liquor / Blue Nebula (5cr)",
+      "_id": "rtd16acdaf0b79af",
+      "name": "Red Dwarf Ale. 2cr, A heavy, iron-rich brew. First one's free.",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Ionized Liquor / Blue Nebula (5cr)",
+      "description": "Red Dwarf Ale. 2cr, A heavy, iron-rich brew. First one's free.",
       "drawn": false,
       "range": [
         3,
@@ -50,14 +50,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaDrink.rta617e8d231439d"
+      "_key": "!tables.results!dsTabCantinaDrink.rtd16acdaf0b79af"
     },
     {
-      "_id": "rtbebdced4160e1c",
-      "name": "Vintage Core-World Wine / Champagne (25cr)",
+      "_id": "rt501bce64488f5a",
+      "name": "Blind Jump. 2cr, 95% ethanol; DC 9 CON or 1 hour of blindness.",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Vintage Core-World Wine / Champagne (25cr)",
+      "description": "Blind Jump. 2cr, 95% ethanol; DC 9 CON or 1 hour of blindness.",
       "drawn": false,
       "range": [
         4,
@@ -65,10 +65,133 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaDrink.rtbebdced4160e1c"
+      "_key": "!tables.results!dsTabCantinaDrink.rt501bce64488f5a"
+    },
+    {
+      "_id": "rt3fbf684f79755b",
+      "name": "Cryo-Vodka. 5cr, Served super-cooled; smokes when poured.",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Cryo-Vodka. 5cr, Served super-cooled; smokes when poured.",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantinaDrink.rt3fbf684f79755b"
+    },
+    {
+      "_id": "rt1a0625c76745c4",
+      "name": "Mag-Lev Lager. 7cr, Suspends sediment in perfect magnetic rings.",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Mag-Lev Lager. 7cr, Suspends sediment in perfect magnetic rings.",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantinaDrink.rt1a0625c76745c4"
+    },
+    {
+      "_id": "rt5429004818d3b6",
+      "name": "Stim-Whiskey. 9cr, Infused with caffeine and mild combat drugs; +1 initiative 1 hour.",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Stim-Whiskey. 9cr, Infused with caffeine and mild combat drugs; +1 initiative 1 hour.",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantinaDrink.rt5429004818d3b6"
+    },
+    {
+      "_id": "rt0a97aee154efb0",
+      "name": "Android's Dream. 10cr, Electric blue fluid; ozone & static taste. +1 INT 1 hour",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Android's Dream. 10cr, Electric blue fluid; ozone & static taste. +1 INT 1 hour",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantinaDrink.rt0a97aee154efb0"
+    },
+    {
+      "_id": "rta3fe11722435ee",
+      "name": "Dark-Matter Draught. 16cr, Weighs 2kg a glass; extremely dense and heavy; -1 DEX 1 hour.",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Dark-Matter Draught. 16cr, Weighs 2kg a glass; extremely dense and heavy; -1 DEX 1 hour.",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantinaDrink.rta3fe11722435ee"
+    },
+    {
+      "_id": "rtf07a588c609a8a",
+      "name": "Supernova Spark. 18cr, Champagne that creates mini-explosions in your mouth; regain 1d4 HP per glass",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Supernova Spark. 18cr, Champagne that creates mini-explosions in your mouth; regain 1d4 HP per glass",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantinaDrink.rtf07a588c609a8a"
+    },
+    {
+      "_id": "rt2876eb61f0625d",
+      "name": "Celestial Gold. 19cr, Clear liquor containing actual nano-flakes of gold that cause skin to glimmer; +1 CHA 1 hour.",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Celestial Gold. 19cr, Clear liquor containing actual nano-flakes of gold that cause skin to glimmer; +1 CHA 1 hour.",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantinaDrink.rt2876eb61f0625d"
+    },
+    {
+      "_id": "rt1a62ff939cdf2a",
+      "name": "Void-Emperor. 20cr, Illegal in 12 sectors; induces pure euphoria; +1 XP.",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Void-Emperor. 20cr, Illegal in 12 sectors; induces pure euphoria; +1 XP.",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantinaDrink.rt1a62ff939cdf2a"
     }
   ],
   "folder": null,
+  "ownership": {
+    "default": 0
+  },
   "flags": {},
   "_key": "!tables!dsTabCantinaDrink"
 }

@@ -1,0 +1,92 @@
+{
+  "_id": "dsTabPoiHighRent",
+  "name": "Settlement POI: High-Rent",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Points of Interest for High-Rent districts.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt0fd54739e18b40",
+      "name": "Corporate Offices",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Corporate Offices",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiHighRent.rt0fd54739e18b40"
+    },
+    {
+      "_id": "rt7c2cef9e7f525a",
+      "name": "Luxury Apartments",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Luxury Apartments",
+      "drawn": false,
+      "range": [
+        2,
+        3
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiHighRent.rt7c2cef9e7f525a"
+    },
+    {
+      "_id": "rt9ed38f27823d29",
+      "name": "Exclusive Lounge",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Exclusive Lounge",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiHighRent.rt9ed38f27823d29"
+    },
+    {
+      "_id": "rt817c6604ecaa3f",
+      "name": "High-End Boutique",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "High-End Boutique",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiHighRent.rt817c6604ecaa3f"
+    },
+    {
+      "_id": "rtd0fb3cfff3bc24",
+      "name": "Security Post",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Security Post",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiHighRent.rtd0fb3cfff3bc24"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabPoiHighRent"
+}

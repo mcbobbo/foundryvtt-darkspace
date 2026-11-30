@@ -1,0 +1,317 @@
+{
+  "_id": "dsTabCivQuirks00",
+  "name": "Civilization Sites: Quirks",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Civilization Sites Quirks (GM Guide p. 155).</p>",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt40711b94b2c886",
+      "name": "Hidden Passage",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Hidden Passage",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt40711b94b2c886"
+    },
+    {
+      "_id": "rt0eb34d82081385",
+      "name": "Scrawled Inscriptions",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Scrawled Inscriptions",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt0eb34d82081385"
+    },
+    {
+      "_id": "rtfb17bd2090be24",
+      "name": "Glowing Crystals",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Glowing Crystals",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rtfb17bd2090be24"
+    },
+    {
+      "_id": "rtd4f92c26f47435",
+      "name": "Looping Hologram",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Looping Hologram",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rtd4f92c26f47435"
+    },
+    {
+      "_id": "rt69115f518c5186",
+      "name": "Dormant Technology",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Dormant Technology",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt69115f518c5186"
+    },
+    {
+      "_id": "rt88a9653b9ed8e5",
+      "name": "Damaged Statue",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Damaged Statue",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt88a9653b9ed8e5"
+    },
+    {
+      "_id": "rt6bbded97793fb7",
+      "name": "Hovering Orb",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Hovering Orb",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt6bbded97793fb7"
+    },
+    {
+      "_id": "rtd3612fc302de25",
+      "name": "Whispering Voices",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Whispering Voices",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rtd3612fc302de25"
+    },
+    {
+      "_id": "rt10c4c19ae3700c",
+      "name": "Data Fragment",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Data Fragment",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt10c4c19ae3700c"
+    },
+    {
+      "_id": "rt7ab6995f7b1b17",
+      "name": "Mysterious Figure",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Mysterious Figure",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt7ab6995f7b1b17"
+    },
+    {
+      "_id": "rt5077d7f427d5a0",
+      "name": "Faded Warning",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Faded Warning",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt5077d7f427d5a0"
+    },
+    {
+      "_id": "rtf11b666c3d9a2e",
+      "name": "Automata Parts",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Automata Parts",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rtf11b666c3d9a2e"
+    },
+    {
+      "_id": "rtbe92cf2e8c3923",
+      "name": "Reversed Polarity",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Reversed Polarity",
+      "drawn": false,
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rtbe92cf2e8c3923"
+    },
+    {
+      "_id": "rt3a579e4f350eda",
+      "name": "Scavenger Nest",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Scavenger Nest",
+      "drawn": false,
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt3a579e4f350eda"
+    },
+    {
+      "_id": "rt8f0b49a32f1d70",
+      "name": "Force Field",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Force Field",
+      "drawn": false,
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt8f0b49a32f1d70"
+    },
+    {
+      "_id": "rt62ac14a04bdd71",
+      "name": "Stellar Map",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Stellar Map",
+      "drawn": false,
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt62ac14a04bdd71"
+    },
+    {
+      "_id": "rtc4cd874fc57167",
+      "name": "Crashed Transport",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Crashed Transport",
+      "drawn": false,
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rtc4cd874fc57167"
+    },
+    {
+      "_id": "rtea300a49331a69",
+      "name": "Power Surge",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Power Surge",
+      "drawn": false,
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rtea300a49331a69"
+    },
+    {
+      "_id": "rta93286f5d256db",
+      "name": "Triad Nexus",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Triad Nexus",
+      "drawn": false,
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rta93286f5d256db"
+    },
+    {
+      "_id": "rt350fb646df953a",
+      "name": "Derelict Spaceship",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Derelict Spaceship",
+      "drawn": false,
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivQuirks00.rt350fb646df953a"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabCivQuirks00"
+}

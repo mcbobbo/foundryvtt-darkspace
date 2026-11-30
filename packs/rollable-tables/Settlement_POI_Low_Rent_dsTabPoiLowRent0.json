@@ -1,0 +1,92 @@
+{
+  "_id": "dsTabPoiLowRent0",
+  "name": "Settlement POI: Low-Rent",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Points of Interest for Low-Rent districts.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt94dd00e98e6ea6",
+      "name": "Waste Disposals/Exhaust",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Waste Disposals/Exhaust",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiLowRent0.rt94dd00e98e6ea6"
+    },
+    {
+      "_id": "rta60cc82281c8ad",
+      "name": "Tenement Block",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Tenement Block",
+      "drawn": false,
+      "range": [
+        2,
+        3
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiLowRent0.rta60cc82281c8ad"
+    },
+    {
+      "_id": "rt8c0a05f1cd21ea",
+      "name": "Black Market Dealer",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Black Market Dealer",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiLowRent0.rt8c0a05f1cd21ea"
+    },
+    {
+      "_id": "rt6174351161437e",
+      "name": "Vendor Stall",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Vendor Stall",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiLowRent0.rt6174351161437e"
+    },
+    {
+      "_id": "rt48519b4bad0b4e",
+      "name": "Shady Cantina",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Shady Cantina",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiLowRent0.rt48519b4bad0b4e"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabPoiLowRent0"
+}

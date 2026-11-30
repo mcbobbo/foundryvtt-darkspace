@@ -1,0 +1,197 @@
+{
+  "_id": "dsTabSettleType0",
+  "name": "System Generation: Settlement Type",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Step Six of Planetary System Generation / Step One of Settlement Generator.</p>",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt040d0bc6b8eebb",
+      "name": "None",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "None",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rt040d0bc6b8eebb"
+    },
+    {
+      "_id": "rt8f865c72bb3cd5",
+      "name": "Outpost",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Outpost",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rt8f865c72bb3cd5"
+    },
+    {
+      "_id": "rt254a52f548b8cd",
+      "name": "Frontier Settlement",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Frontier Settlement",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rt254a52f548b8cd"
+    },
+    {
+      "_id": "rta0487da07d7839",
+      "name": "Farms",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Farms",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rta0487da07d7839"
+    },
+    {
+      "_id": "rtd1bad0fe55f780",
+      "name": "Camps",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Camps",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rtd1bad0fe55f780"
+    },
+    {
+      "_id": "rtff23bff84c41a5",
+      "name": "Villages",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Villages",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rtff23bff84c41a5"
+    },
+    {
+      "_id": "rte6cc6353e08909",
+      "name": "Towns",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Towns",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rte6cc6353e08909"
+    },
+    {
+      "_id": "rt778632ea0989cc",
+      "name": "Small cities",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Small cities",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rt778632ea0989cc"
+    },
+    {
+      "_id": "rta21683fbe114c0",
+      "name": "Large Cities",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Large Cities",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rta21683fbe114c0"
+    },
+    {
+      "_id": "rt2e788f04688a92",
+      "name": "Metropolis",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Metropolis",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rt2e788f04688a92"
+    },
+    {
+      "_id": "rtfe6ef9db2bd234",
+      "name": "Megalopolis",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Megalopolis",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rtfe6ef9db2bd234"
+    },
+    {
+      "_id": "rt9e510351f4e291",
+      "name": "Military Base",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Military Base",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleType0.rt9e510351f4e291"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabSettleType0"
+}

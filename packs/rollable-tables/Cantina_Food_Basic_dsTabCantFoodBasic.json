@@ -1,0 +1,107 @@
+{
+  "_id": "dsTabCantFoodBasic",
+  "name": "Cantina Food: Basic",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Basic (3d6 cr) served at Local Bars and Exclusive Lounges.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt8c3547dc34edb3",
+      "name": "Soy-Patty Burger (3d6 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Soy-Patty Burger (3d6 cr)",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodBasic.rt8c3547dc34edb3"
+    },
+    {
+      "_id": "rt6ac0af9d32d5cb",
+      "name": "Live \"HydraNoodles\" (3d6 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Live \"HydraNoodles\" (3d6 cr)",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodBasic.rt6ac0af9d32d5cb"
+    },
+    {
+      "_id": "rt3bf5a2acae9aeb",
+      "name": "Synth-Steak Slab (3d6 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Synth-Steak Slab (3d6 cr)",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodBasic.rt3bf5a2acae9aeb"
+    },
+    {
+      "_id": "rte4f1f34a31f1cb",
+      "name": "Meal-Block Type B (3d6 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Meal-Block Type B (3d6 cr)",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodBasic.rte4f1f34a31f1cb"
+    },
+    {
+      "_id": "rt974a4b125aa1cc",
+      "name": "Culture-Vat Chicken (3d6 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Culture-Vat Chicken (3d6 cr)",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodBasic.rt974a4b125aa1cc"
+    },
+    {
+      "_id": "rtbab177676f404a",
+      "name": "Spiced Tofu Brick (3d6 cr)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Spiced Tofu Brick (3d6 cr)",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCantFoodBasic.rtbab177676f404a"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabCantFoodBasic"
+}

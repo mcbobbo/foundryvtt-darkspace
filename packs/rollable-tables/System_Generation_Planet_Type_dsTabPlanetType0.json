@@ -1,0 +1,107 @@
+{
+  "_id": "dsTabPlanetType0",
+  "name": "System Generation: Planet Type",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Step Four of Planetary System Generation. Roll the listed die; on a 1, sapient life exists.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt8e900c4304d611",
+      "name": "Broken (d20)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Broken (d20)",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPlanetType0.rt8e900c4304d611"
+    },
+    {
+      "_id": "rt77b00db745b92f",
+      "name": "Barren Rock (d12)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Barren Rock (d12)",
+      "drawn": false,
+      "range": [
+        2,
+        3
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPlanetType0.rt77b00db745b92f"
+    },
+    {
+      "_id": "rt9cac4e62cba1de",
+      "name": "Gas Planet (d10)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Gas Planet (d10)",
+      "drawn": false,
+      "range": [
+        4,
+        5
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPlanetType0.rt9cac4e62cba1de"
+    },
+    {
+      "_id": "rtdc98cc7fb313f2",
+      "name": "Single Biome (d8)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Single Biome (d8)",
+      "drawn": false,
+      "range": [
+        6,
+        7
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPlanetType0.rtdc98cc7fb313f2"
+    },
+    {
+      "_id": "rt77b747b1eed66a",
+      "name": "Diverse Biomes (d6)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Diverse Biomes (d6)",
+      "drawn": false,
+      "range": [
+        8,
+        9
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPlanetType0.rt77b747b1eed66a"
+    },
+    {
+      "_id": "rtbc14b716faabf1",
+      "name": "Artificial (d4)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Artificial (d4)",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPlanetType0.rtbc14b716faabf1"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabPlanetType0"
+}

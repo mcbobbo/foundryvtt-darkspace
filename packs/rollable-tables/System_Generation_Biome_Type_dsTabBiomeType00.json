@@ -1,0 +1,317 @@
+{
+  "_id": "dsTabBiomeType00",
+  "name": "System Generation: Biome Type",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Step Seven of Planetary System Generation.</p>",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rtbeb88e63f3dc56",
+      "name": "Rocky Desert",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Rocky Desert",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rtbeb88e63f3dc56"
+    },
+    {
+      "_id": "rt6672ba050ee5e8",
+      "name": "Sandy Desert",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Sandy Desert",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt6672ba050ee5e8"
+    },
+    {
+      "_id": "rt98c2ab32b4592f",
+      "name": "Icy Plains",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Icy Plains",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt98c2ab32b4592f"
+    },
+    {
+      "_id": "rt46161341f24fa8",
+      "name": "Icy Mountains",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Icy Mountains",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt46161341f24fa8"
+    },
+    {
+      "_id": "rtc4241124ae91fd",
+      "name": "Tundra",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Tundra",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rtc4241124ae91fd"
+    },
+    {
+      "_id": "rt5e3e42cfbd2360",
+      "name": "Taiga",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Taiga",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt5e3e42cfbd2360"
+    },
+    {
+      "_id": "rt2abfb1ea23bc2c",
+      "name": "Coniferous Forest",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Coniferous Forest",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt2abfb1ea23bc2c"
+    },
+    {
+      "_id": "rt9e2de1b905cf42",
+      "name": "Deciduous Forest",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Deciduous Forest",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt9e2de1b905cf42"
+    },
+    {
+      "_id": "rt292b06d19c1603",
+      "name": "Jungle",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Jungle",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt292b06d19c1603"
+    },
+    {
+      "_id": "rt581a3a71516231",
+      "name": "Plains",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Plains",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt581a3a71516231"
+    },
+    {
+      "_id": "rtd027ea1aa05d58",
+      "name": "Savannah",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Savannah",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rtd027ea1aa05d58"
+    },
+    {
+      "_id": "rt448df51e686bb3",
+      "name": "Moors",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Moors",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt448df51e686bb3"
+    },
+    {
+      "_id": "rt325bf187f6c8af",
+      "name": "Marsh",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Marsh",
+      "drawn": false,
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt325bf187f6c8af"
+    },
+    {
+      "_id": "rt8c9681e608cf46",
+      "name": "Swamp",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Swamp",
+      "drawn": false,
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt8c9681e608cf46"
+    },
+    {
+      "_id": "rte854e56fcf85c7",
+      "name": "Ocean",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Ocean",
+      "drawn": false,
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rte854e56fcf85c7"
+    },
+    {
+      "_id": "rtad43388f4b21c9",
+      "name": "Archipelago",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Archipelago",
+      "drawn": false,
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rtad43388f4b21c9"
+    },
+    {
+      "_id": "rta6d590bc6c8bc4",
+      "name": "Fungal Forest",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Fungal Forest",
+      "drawn": false,
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rta6d590bc6c8bc4"
+    },
+    {
+      "_id": "rtb8cb78aecee2fa",
+      "name": "Volcanic",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Volcanic",
+      "drawn": false,
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rtb8cb78aecee2fa"
+    },
+    {
+      "_id": "rtbd0dea1f621414",
+      "name": "Radioactive",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Radioactive",
+      "drawn": false,
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rtbd0dea1f621414"
+    },
+    {
+      "_id": "rt05d0f9d82cc578",
+      "name": "Cavernous",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Cavernous",
+      "drawn": false,
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabBiomeType00.rt05d0f9d82cc578"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabBiomeType00"
+}

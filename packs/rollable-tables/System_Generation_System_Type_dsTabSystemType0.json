@@ -1,0 +1,77 @@
+{
+  "_id": "dsTabSystemType0",
+  "name": "System Generation: System Type",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Step One of Planetary System Generation.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt2f0cbe13037b97",
+      "name": "No Star",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "No Star",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemType0.rt2f0cbe13037b97"
+    },
+    {
+      "_id": "rt1065c29d127c12",
+      "name": "Single Star",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Single Star",
+      "drawn": false,
+      "range": [
+        2,
+        4
+      ],
+      "weight": 3,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemType0.rt1065c29d127c12"
+    },
+    {
+      "_id": "rt80fd32ac0de960",
+      "name": "Binary Star",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Binary Star",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemType0.rt80fd32ac0de960"
+    },
+    {
+      "_id": "rt35b07e630c111f",
+      "name": "Black Hole",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Black Hole",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSystemType0.rt35b07e630c111f"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabSystemType0"
+}

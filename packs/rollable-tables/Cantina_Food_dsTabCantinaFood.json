@@ -2,17 +2,17 @@
   "_id": "dsTabCantinaFood",
   "name": "Cantina: Food",
   "img": "icons/svg/d20-grey.svg",
-  "description": "<p>Available dishes at spacer taverns.</p>",
+  "description": "<p>DarkSpace Cantina Food table (Scraps / Basic / Rich).</p>",
   "formula": "1d6",
   "replacement": true,
   "displayRoll": true,
   "results": [
     {
-      "_id": "rtbaab22d28dcb0e",
-      "name": "Algae Sludge / Protein Paste (1cr)",
+      "_id": "rt0c84226dba523f",
+      "name": "Scraps: Algae Sludge (1d4 cr) | Basic: Soy-Patty Burger (3d6 cr) | Rich: Caelix Steak (1d10x10 cr)",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Algae Sludge / Protein Paste (1cr)",
+      "description": "Scraps: Algae Sludge (1d4 cr) | Basic: Soy-Patty Burger (3d6 cr) | Rich: Caelix Steak (1d10x10 cr)",
       "drawn": false,
       "range": [
         1,
@@ -20,14 +20,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaFood.rtbaab22d28dcb0e"
+      "_key": "!tables.results!dsTabCantinaFood.rt0c84226dba523f"
     },
     {
-      "_id": "rt4efd544a4e727a",
-      "name": "Hydroponic Greens & Soy-Rations (3cr)",
+      "_id": "rt1c3793f3446bcd",
+      "name": "Scraps: Roach-Bar (1d4 cr) | Basic: Live \"HydraNoodles\" (3d6 cr) | Rich: Space Crab Legs (1d10x10 cr)",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Hydroponic Greens & Soy-Rations (3cr)",
+      "description": "Scraps: Roach-Bar (1d4 cr) | Basic: Live \"HydraNoodles\" (3d6 cr) | Rich: Space Crab Legs (1d10x10 cr)",
       "drawn": false,
       "range": [
         2,
@@ -35,14 +35,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaFood.rt4efd544a4e727a"
+      "_key": "!tables.results!dsTabCantinaFood.rt1c3793f3446bcd"
     },
     {
-      "_id": "rtf04b32556cad1c",
-      "name": "Deep-Fry Rat / Tube Grubs (2cr)",
+      "_id": "rt027edfe33f76b3",
+      "name": "Scraps: Recycled Yeast Paste (1d4 cr) | Basic: Synth-Steak Slab (3d6 cr) | Rich: Sun-Ripened Verdanite (1d10x10 cr)",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Deep-Fry Rat / Tube Grubs (2cr)",
+      "description": "Scraps: Recycled Yeast Paste (1d4 cr) | Basic: Synth-Steak Slab (3d6 cr) | Rich: Sun-Ripened Verdanite (1d10x10 cr)",
       "drawn": false,
       "range": [
         3,
@@ -50,14 +50,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaFood.rtf04b32556cad1c"
+      "_key": "!tables.results!dsTabCantinaFood.rt027edfe33f76b3"
     },
     {
-      "_id": "rt4abc62038de9c9",
-      "name": "Seared Xenobird / Fresh Protein Steak (15cr)",
+      "_id": "rtcd906abbcac3b7",
+      "name": "Scraps: Dried Food Squares (1d4 cr) | Basic: Meal-Block Type B (3d6 cr) | Rich: Starhorn Caviar (1d10x10 cr)",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Seared Xenobird / Fresh Protein Steak (15cr)",
+      "description": "Scraps: Dried Food Squares (1d4 cr) | Basic: Meal-Block Type B (3d6 cr) | Rich: Starhorn Caviar (1d10x10 cr)",
       "drawn": false,
       "range": [
         4,
@@ -65,14 +65,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaFood.rt4abc62038de9c9"
+      "_key": "!tables.results!dsTabCantinaFood.rtcd906abbcac3b7"
     },
     {
-      "_id": "rte3fd39849b2083",
-      "name": "Synthesized Curry & Nutrient Mash (4cr)",
+      "_id": "rt7c453fcb9e900e",
+      "name": "Scraps: Spacebat-on-a-Stick (1d4 cr) | Basic: Culture-Vat Chicken (3d6 cr) | Rich: Raptor Ribs (1d10x10 cr)",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Synthesized Curry & Nutrient Mash (4cr)",
+      "description": "Scraps: Spacebat-on-a-Stick (1d4 cr) | Basic: Culture-Vat Chicken (3d6 cr) | Rich: Raptor Ribs (1d10x10 cr)",
       "drawn": false,
       "range": [
         5,
@@ -80,14 +80,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaFood.rte3fd39849b2083"
+      "_key": "!tables.results!dsTabCantinaFood.rt7c453fcb9e900e"
     },
     {
-      "_id": "rt24df058d31b23d",
-      "name": "Smoked Leviathan Ribs / Delicacy Plate (50cr)",
+      "_id": "rte4520ac29ef50d",
+      "name": "Scraps: Vat Scrapings (1d4 cr) | Basic: Spiced Tofu Brick (3d6 cr) | Rich: Glazed Xeno-Wing (1d10x10 cr)",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Smoked Leviathan Ribs / Delicacy Plate (50cr)",
+      "description": "Scraps: Vat Scrapings (1d4 cr) | Basic: Spiced Tofu Brick (3d6 cr) | Rich: Glazed Xeno-Wing (1d10x10 cr)",
       "drawn": false,
       "range": [
         6,
@@ -95,10 +95,13 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabCantinaFood.rt24df058d31b23d"
+      "_key": "!tables.results!dsTabCantinaFood.rte4520ac29ef50d"
     }
   ],
   "folder": null,
+  "ownership": {
+    "default": 0
+  },
   "flags": {},
   "_key": "!tables!dsTabCantinaFood"
 }

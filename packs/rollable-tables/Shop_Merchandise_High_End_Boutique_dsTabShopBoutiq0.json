@@ -1,0 +1,197 @@
+{
+  "_id": "dsTabShopBoutiq0",
+  "name": "Shop Merchandise: High-End Boutique",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>High-End Boutique merchandise (GM Guide).</p>",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt81b22e6d21dabb",
+      "name": "Antiques and Art",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Antiques and Art",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt81b22e6d21dabb"
+    },
+    {
+      "_id": "rt2c91d0f67cedcb",
+      "name": "Designer Augmentations",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Designer Augmentations",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt2c91d0f67cedcb"
+    },
+    {
+      "_id": "rte17997298fb218",
+      "name": "Tailored Fashion",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Tailored Fashion",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rte17997298fb218"
+    },
+    {
+      "_id": "rt473dc233dba9c2",
+      "name": "Servant Automata",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Servant Automata",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt473dc233dba9c2"
+    },
+    {
+      "_id": "rt74e9220a15d694",
+      "name": "Genetic Therapies",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Genetic Therapies",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt74e9220a15d694"
+    },
+    {
+      "_id": "rt9e26df5b657116",
+      "name": "Bespoke Entertainment",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Bespoke Entertainment",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt9e26df5b657116"
+    },
+    {
+      "_id": "rt2077306c337efa",
+      "name": "Exotic Liquor",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Exotic Liquor",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt2077306c337efa"
+    },
+    {
+      "_id": "rt37d225e8a30904",
+      "name": "Pets",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Pets",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt37d225e8a30904"
+    },
+    {
+      "_id": "rt80e918784ee5ef",
+      "name": "Luxury Substances",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Luxury Substances",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt80e918784ee5ef"
+    },
+    {
+      "_id": "rt770878cb2a4655",
+      "name": "Bleeding-edge Tech",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Bleeding-edge Tech",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt770878cb2a4655"
+    },
+    {
+      "_id": "rte8ef859dae2166",
+      "name": "Sport Vehicles",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Sport Vehicles",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rte8ef859dae2166"
+    },
+    {
+      "_id": "rt41b543e8aaab51",
+      "name": "Vessels",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Vessels",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBoutiq0.rt41b543e8aaab51"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabShopBoutiq0"
+}

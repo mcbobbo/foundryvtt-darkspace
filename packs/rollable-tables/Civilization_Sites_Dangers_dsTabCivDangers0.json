@@ -1,0 +1,317 @@
+{
+  "_id": "dsTabCivDangers0",
+  "name": "Civilization Sites: Dangers",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Civilization Sites Dangers (GM Guide p. 155).</p>",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt9db7a2e5ac5d6d",
+      "name": "Rogue Androids",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Rogue Androids",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt9db7a2e5ac5d6d"
+    },
+    {
+      "_id": "rt53460c777d2916",
+      "name": "Security Drones",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Security Drones",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt53460c777d2916"
+    },
+    {
+      "_id": "rt2d40076d8a2aec",
+      "name": "Broken Conduits",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Broken Conduits",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt2d40076d8a2aec"
+    },
+    {
+      "_id": "rt2cac98fb568216",
+      "name": "Cybernetic Gangs",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Cybernetic Gangs",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt2cac98fb568216"
+    },
+    {
+      "_id": "rt023f669e6aebe2",
+      "name": "Corrupt Officials",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Corrupt Officials",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt023f669e6aebe2"
+    },
+    {
+      "_id": "rtbfd3b3fc76d044",
+      "name": "Surveillance Systems",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Surveillance Systems",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rtbfd3b3fc76d044"
+    },
+    {
+      "_id": "rtcae3f9024a9157",
+      "name": "Active Defenses",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Active Defenses",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rtcae3f9024a9157"
+    },
+    {
+      "_id": "rt66672db1496202",
+      "name": "Malfunctioning Tech",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Malfunctioning Tech",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt66672db1496202"
+    },
+    {
+      "_id": "rt56aa993cf25b90",
+      "name": "Energy Weapons",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Energy Weapons",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt56aa993cf25b90"
+    },
+    {
+      "_id": "rt2126553d1e142c",
+      "name": "Toxic Spills",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Toxic Spills",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt2126553d1e142c"
+    },
+    {
+      "_id": "rt91b62dc9a5c106",
+      "name": "Inhabited Lair",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Inhabited Lair",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt91b62dc9a5c106"
+    },
+    {
+      "_id": "rt12c730c0a2d581",
+      "name": "Flood Zone",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Flood Zone",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt12c730c0a2d581"
+    },
+    {
+      "_id": "rtfe9c7c6f89410d",
+      "name": "Power Outages",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Power Outages",
+      "drawn": false,
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rtfe9c7c6f89410d"
+    },
+    {
+      "_id": "rt26dbb5e1570d3b",
+      "name": "Ambushing Enemy",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Ambushing Enemy",
+      "drawn": false,
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt26dbb5e1570d3b"
+    },
+    {
+      "_id": "rt6e56a0a71d709a",
+      "name": "Approaching Storm",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Approaching Storm",
+      "drawn": false,
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt6e56a0a71d709a"
+    },
+    {
+      "_id": "rtfa912e855dcbb6",
+      "name": "Structural Collapses",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Structural Collapses",
+      "drawn": false,
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rtfa912e855dcbb6"
+    },
+    {
+      "_id": "rt0d7124a8853d85",
+      "name": "Hostile Base",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Hostile Base",
+      "drawn": false,
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt0d7124a8853d85"
+    },
+    {
+      "_id": "rt4423a429926fa5",
+      "name": "Rebel Factions",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Rebel Factions",
+      "drawn": false,
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt4423a429926fa5"
+    },
+    {
+      "_id": "rt53e8c25dd81f4c",
+      "name": "Social Unrest",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Social Unrest",
+      "drawn": false,
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rt53e8c25dd81f4c"
+    },
+    {
+      "_id": "rtf08de2ba9a4ae3",
+      "name": "Imperiled Civilian",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Imperiled Civilian",
+      "drawn": false,
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabCivDangers0.rtf08de2ba9a4ae3"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabCivDangers0"
+}

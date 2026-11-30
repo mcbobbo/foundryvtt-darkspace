@@ -1,0 +1,122 @@
+{
+  "_id": "dsTabSettleDistN",
+  "name": "Settlement: Number of Districts",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Number of district dice to roll based on Settlement Type (d12).</p>",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt9ea914f360d24b",
+      "name": "None",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "None",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleDistN.rt9ea914f360d24b"
+    },
+    {
+      "_id": "rtfa5f0ab71dd5f0",
+      "name": "3d4",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "3d4",
+      "drawn": false,
+      "range": [
+        2,
+        5
+      ],
+      "weight": 4,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleDistN.rtfa5f0ab71dd5f0"
+    },
+    {
+      "_id": "rtb5cd7bfe9db746",
+      "name": "4d4",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "4d4",
+      "drawn": false,
+      "range": [
+        6,
+        7
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleDistN.rtb5cd7bfe9db746"
+    },
+    {
+      "_id": "rtd3a0bef6949700",
+      "name": "6d6",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "6d6",
+      "drawn": false,
+      "range": [
+        8,
+        9
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleDistN.rtd3a0bef6949700"
+    },
+    {
+      "_id": "rt7b7a9366be8d3a",
+      "name": "8d8",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "8d8",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleDistN.rt7b7a9366be8d3a"
+    },
+    {
+      "_id": "rtbf402679ceba78",
+      "name": "10d8",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "10d8",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleDistN.rtbf402679ceba78"
+    },
+    {
+      "_id": "rt93c05d1273f808",
+      "name": "6d8 (with advantage)",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "6d8 (with advantage)",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabSettleDistN.rt93c05d1273f808"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabSettleDistN"
+}

@@ -2,17 +2,17 @@
   "_id": "dsTabShopObj",
   "name": "Shop Names: Object",
   "img": "icons/svg/d20-grey.svg",
-  "description": "<p>Establishment type for vendor.</p>",
+  "description": "<p>Object word for shop names (GM Guide).</p>",
   "formula": "1d20",
   "replacement": true,
   "displayRoll": true,
   "results": [
     {
-      "_id": "rtc90933f7d35a64",
-      "name": "Vault",
+      "_id": "rtb6f00a56196c9a",
+      "name": "Rocket",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Vault",
+      "description": "Rocket",
       "drawn": false,
       "range": [
         1,
@@ -20,14 +20,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rtc90933f7d35a64"
+      "_key": "!tables.results!dsTabShopObj.rtb6f00a56196c9a"
     },
     {
-      "_id": "rt8f85d6ee95cd7a",
-      "name": "Exchange",
+      "_id": "rt587d099587b880",
+      "name": "Moon",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Exchange",
+      "description": "Moon",
       "drawn": false,
       "range": [
         2,
@@ -35,14 +35,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt8f85d6ee95cd7a"
+      "_key": "!tables.results!dsTabShopObj.rt587d099587b880"
     },
     {
-      "_id": "rtebdcc640319115",
-      "name": "Locker",
+      "_id": "rt75e25bad285efb",
+      "name": "Star",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Locker",
+      "description": "Star",
       "drawn": false,
       "range": [
         3,
@@ -50,14 +50,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rtebdcc640319115"
+      "_key": "!tables.results!dsTabShopObj.rt75e25bad285efb"
     },
     {
-      "_id": "rtc4b1297f8bbb72",
-      "name": "Terminal",
+      "_id": "rt180c9dbf56ccc0",
+      "name": "Comet",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Terminal",
+      "description": "Comet",
       "drawn": false,
       "range": [
         4,
@@ -65,14 +65,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rtc4b1297f8bbb72"
+      "_key": "!tables.results!dsTabShopObj.rt180c9dbf56ccc0"
     },
     {
-      "_id": "rt1120ec5caec605",
-      "name": "Depot",
+      "_id": "rt84969e7be16b4e",
+      "name": "Dog",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Depot",
+      "description": "Dog",
       "drawn": false,
       "range": [
         5,
@@ -80,14 +80,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt1120ec5caec605"
+      "_key": "!tables.results!dsTabShopObj.rt84969e7be16b4e"
     },
     {
-      "_id": "rtbda5f7ee8722f3",
-      "name": "Cartel",
+      "_id": "rt26ca5f4cf4dd8e",
+      "name": "Rat",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Cartel",
+      "description": "Rat",
       "drawn": false,
       "range": [
         6,
@@ -95,14 +95,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rtbda5f7ee8722f3"
+      "_key": "!tables.results!dsTabShopObj.rt26ca5f4cf4dd8e"
     },
     {
-      "_id": "rt3fa85ae5c45305",
-      "name": "Bazaar",
+      "_id": "rt4e9f21bc889b09",
+      "name": "Engine",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Bazaar",
+      "description": "Engine",
       "drawn": false,
       "range": [
         7,
@@ -110,14 +110,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt3fa85ae5c45305"
+      "_key": "!tables.results!dsTabShopObj.rt4e9f21bc889b09"
     },
     {
-      "_id": "rt30bd5234321118",
-      "name": "Market",
+      "_id": "rt7a20277d34015e",
+      "name": "Piston",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Market",
+      "description": "Piston",
       "drawn": false,
       "range": [
         8,
@@ -125,14 +125,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt30bd5234321118"
+      "_key": "!tables.results!dsTabShopObj.rt7a20277d34015e"
     },
     {
-      "_id": "rt4587b6959368e0",
-      "name": "Emporium",
+      "_id": "rt87ceac0bf7e03a",
+      "name": "Airlock",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Emporium",
+      "description": "Airlock",
       "drawn": false,
       "range": [
         9,
@@ -140,14 +140,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt4587b6959368e0"
+      "_key": "!tables.results!dsTabShopObj.rt87ceac0bf7e03a"
     },
     {
-      "_id": "rtfc2e9d771dbe1a",
-      "name": "Outfitter",
+      "_id": "rtbbf0187e630865",
+      "name": "Void",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Outfitter",
+      "description": "Void",
       "drawn": false,
       "range": [
         10,
@@ -155,14 +155,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rtfc2e9d771dbe1a"
+      "_key": "!tables.results!dsTabShopObj.rtbbf0187e630865"
     },
     {
-      "_id": "rt5e75a0297ff7c5",
-      "name": "Pawn",
+      "_id": "rt583e1de904d02d",
+      "name": "Nebula",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Pawn",
+      "description": "Nebula",
       "drawn": false,
       "range": [
         11,
@@ -170,14 +170,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt5e75a0297ff7c5"
+      "_key": "!tables.results!dsTabShopObj.rt583e1de904d02d"
     },
     {
-      "_id": "rt00100981cd0ba0",
-      "name": "Trader",
+      "_id": "rtb4507830ae3eb7",
+      "name": "Anchor",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Trader",
+      "description": "Anchor",
       "drawn": false,
       "range": [
         12,
@@ -185,14 +185,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt00100981cd0ba0"
+      "_key": "!tables.results!dsTabShopObj.rtb4507830ae3eb7"
     },
     {
-      "_id": "rtd49a2f61863a5d",
-      "name": "Loom",
+      "_id": "rt00e0573d3b1738",
+      "name": "Lantern",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Loom",
+      "description": "Lantern",
       "drawn": false,
       "range": [
         13,
@@ -200,14 +200,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rtd49a2f61863a5d"
+      "_key": "!tables.results!dsTabShopObj.rt00e0573d3b1738"
     },
     {
-      "_id": "rtd1c5a5df297eb1",
-      "name": "Forge",
+      "_id": "rt95f4f02f5ef848",
+      "name": "Dwarf",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Forge",
+      "description": "Dwarf",
       "drawn": false,
       "range": [
         14,
@@ -215,14 +215,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rtd1c5a5df297eb1"
+      "_key": "!tables.results!dsTabShopObj.rt95f4f02f5ef848"
     },
     {
-      "_id": "rt2390c590202c1e",
-      "name": "Arms",
+      "_id": "rt37a09a71fa66c9",
+      "name": "Giant",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Arms",
+      "description": "Giant",
       "drawn": false,
       "range": [
         15,
@@ -230,14 +230,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt2390c590202c1e"
+      "_key": "!tables.results!dsTabShopObj.rt37a09a71fa66c9"
     },
     {
-      "_id": "rt23afc8cd84a4cd",
-      "name": "Surplus",
+      "_id": "rtdc8973eeb6bf77",
+      "name": "Pulsar",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Surplus",
+      "description": "Pulsar",
       "drawn": false,
       "range": [
         16,
@@ -245,14 +245,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt23afc8cd84a4cd"
+      "_key": "!tables.results!dsTabShopObj.rtdc8973eeb6bf77"
     },
     {
-      "_id": "rt3472d0a1e3d4fc",
-      "name": "Corner",
+      "_id": "rtc56894a8a3443d",
+      "name": "Serpent",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Corner",
+      "description": "Serpent",
       "drawn": false,
       "range": [
         17,
@@ -260,14 +260,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt3472d0a1e3d4fc"
+      "_key": "!tables.results!dsTabShopObj.rtc56894a8a3443d"
     },
     {
-      "_id": "rt8e81847ec8ed08",
-      "name": "Stall",
+      "_id": "rtd48d937467a491",
+      "name": "Eye",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Stall",
+      "description": "Eye",
       "drawn": false,
       "range": [
         18,
@@ -275,14 +275,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt8e81847ec8ed08"
+      "_key": "!tables.results!dsTabShopObj.rtd48d937467a491"
     },
     {
-      "_id": "rt1df753b61d4ff1",
-      "name": "Haven",
+      "_id": "rtcdeae883663c52",
+      "name": "Drifter",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Haven",
+      "description": "Drifter",
       "drawn": false,
       "range": [
         19,
@@ -290,14 +290,14 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rt1df753b61d4ff1"
+      "_key": "!tables.results!dsTabShopObj.rtcdeae883663c52"
     },
     {
-      "_id": "rta5e32c8bc8a991",
-      "name": "Supply",
+      "_id": "rtd73da93d2fcaba",
+      "name": "Reactor",
       "type": "text",
       "img": "icons/svg/d20-black.svg",
-      "description": "Supply",
+      "description": "Reactor",
       "drawn": false,
       "range": [
         20,
@@ -305,10 +305,13 @@
       ],
       "weight": 1,
       "flags": {},
-      "_key": "!tables.results!dsTabShopObj.rta5e32c8bc8a991"
+      "_key": "!tables.results!dsTabShopObj.rtd73da93d2fcaba"
     }
   ],
   "folder": null,
+  "ownership": {
+    "default": 0
+  },
   "flags": {},
   "_key": "!tables!dsTabShopObj"
 }

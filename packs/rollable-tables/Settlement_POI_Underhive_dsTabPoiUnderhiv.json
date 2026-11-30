@@ -1,0 +1,92 @@
+{
+  "_id": "dsTabPoiUnderhiv",
+  "name": "Settlement POI: Underhive",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Points of Interest for Underhive districts.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt1c60db46a9b5ad",
+      "name": "Gang Hideout",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Gang Hideout",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiUnderhiv.rt1c60db46a9b5ad"
+    },
+    {
+      "_id": "rtf5a8e7d58d8d89",
+      "name": "Seedy Capsule Hotel",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Seedy Capsule Hotel",
+      "drawn": false,
+      "range": [
+        2,
+        3
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiUnderhiv.rtf5a8e7d58d8d89"
+    },
+    {
+      "_id": "rt9d7926c3311493",
+      "name": "Shady Cantina",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Shady Cantina",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiUnderhiv.rt9d7926c3311493"
+    },
+    {
+      "_id": "rtf5d995c2dffdab",
+      "name": "Black Market Dealer",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Black Market Dealer",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiUnderhiv.rtf5d995c2dffdab"
+    },
+    {
+      "_id": "rt25cff4c70387df",
+      "name": "Fixer's Den",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Fixer's Den",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiUnderhiv.rt25cff4c70387df"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabPoiUnderhiv"
+}

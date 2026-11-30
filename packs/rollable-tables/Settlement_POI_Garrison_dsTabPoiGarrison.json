@@ -1,0 +1,92 @@
+{
+  "_id": "dsTabPoiGarrison",
+  "name": "Settlement POI: Garrison",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Points of Interest for Garrison districts.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rt3b1f5522653766",
+      "name": "Armory",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Armory",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiGarrison.rt3b1f5522653766"
+    },
+    {
+      "_id": "rt32407f004c5fe3",
+      "name": "Barracks",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Barracks",
+      "drawn": false,
+      "range": [
+        2,
+        3
+      ],
+      "weight": 2,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiGarrison.rt32407f004c5fe3"
+    },
+    {
+      "_id": "rt46776be9b679f7",
+      "name": "Local Bar",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Local Bar",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiGarrison.rt46776be9b679f7"
+    },
+    {
+      "_id": "rt8630ac6ffa31ee",
+      "name": "Logistics/Transportation",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Logistics/Transportation",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiGarrison.rt8630ac6ffa31ee"
+    },
+    {
+      "_id": "rta18c8a9385e627",
+      "name": "Command Center",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Command Center",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabPoiGarrison.rta18c8a9385e627"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabPoiGarrison"
+}

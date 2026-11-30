@@ -1,0 +1,197 @@
+{
+  "_id": "dsTabShopBlkMkt0",
+  "name": "Shop Merchandise: Black Market Dealer",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Black Market Dealer merchandise (GM Guide).</p>",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rtbafe37f2cf203b",
+      "name": "Contraband Armaments",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Contraband Armaments",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rtbafe37f2cf203b"
+    },
+    {
+      "_id": "rt57b469e9e3ed1c",
+      "name": "Narcotics",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Narcotics",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rt57b469e9e3ed1c"
+    },
+    {
+      "_id": "rt1d72946fc9217b",
+      "name": "Darkdata Broker",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Darkdata Broker",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rt1d72946fc9217b"
+    },
+    {
+      "_id": "rt6a0a3514f86441",
+      "name": "Scavenged Cybernetics",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Scavenged Cybernetics",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rt6a0a3514f86441"
+    },
+    {
+      "_id": "rt2c106b53263cb6",
+      "name": "Illegal Luxuries",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Illegal Luxuries",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rt2c106b53263cb6"
+    },
+    {
+      "_id": "rt9e1ed382d2cb1d",
+      "name": "Organics",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Organics",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rt9e1ed382d2cb1d"
+    },
+    {
+      "_id": "rtd2e50ee4de6dc8",
+      "name": "Restricted Automata",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Restricted Automata",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rtd2e50ee4de6dc8"
+    },
+    {
+      "_id": "rted4fbd4df6f92d",
+      "name": "Modded Vehicles",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Modded Vehicles",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rted4fbd4df6f92d"
+    },
+    {
+      "_id": "rt0dbf19a6220611",
+      "name": "Scrap/Junk",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Scrap/Junk",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rt0dbf19a6220611"
+    },
+    {
+      "_id": "rt51d201c182d437",
+      "name": "Bootleg Entertainment",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Bootleg Entertainment",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rt51d201c182d437"
+    },
+    {
+      "_id": "rt15b710a289b96f",
+      "name": "Stolen Ships",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Stolen Ships",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rt15b710a289b96f"
+    },
+    {
+      "_id": "rtbda33fac2090f7",
+      "name": "Livestock",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Livestock",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "flags": {},
+      "_key": "!tables.results!dsTabShopBlkMkt0.rtbda33fac2090f7"
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!tables!dsTabShopBlkMkt0"
+}
